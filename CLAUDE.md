@@ -39,7 +39,7 @@ Goal: a human opens any file and edits it without learning a framework.
 - `develop` is the default and working branch; `main` takes releases only. Every change is a branch merged into `develop` by a pull request; nothing is committed directly on `develop` or `main`. Release: PR `develop` → `main`, then merge `main` back into `develop` with a merge commit.
 - A change the user sees adds a line under `## Unreleased` in `CHANGELOG.md`, written for the user.
 - No CI in v1: `swift test`, run locally, is the gate. A future workflow file sets `permissions: contents: read`, uses no caching, and gives every `actions/upload-artifact` step `retention-days: 1`.
-- Push and open pull requests when the developer asks.
+- Claude pushes its branches, opens the pull requests into `develop` and merges them itself (merge commit); the developer does not review or merge them. Release PRs `develop` → `main` still wait for the developer's word.
 
 ## How we work
 
