@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-cth_paint is a simple, fast raster paint program for macOS 15 (Apple Silicon) with a built-in driver for one tablet, the Wacom CTH-480 (Intuos Pen & Touch S): the app reads the tablet over HID itself, no Wacom driver. v1 is a canvas, a pen with pressure, the pen's eraser end, layers, fill, undo and PNG export. The pen works only while the app is active.
+cth_paint is a simple, fast raster paint program for macOS 15 (Apple Silicon) with a built-in driver for one tablet, the Wacom CTH-480 (Intuos Pen & Touch S): the app reads the tablet over HID itself, no Wacom driver. v1 is a canvas, a pen with pressure, the pen's eraser end, layers, fill, undo and PNG export. While the app runs, the pen is the mouse for the whole computer (cursor and clicks everywhere); pressure is used only on the canvas.
 
 **Status: planning.** There is no app code yet. The plan is a wayfinder map in the issue tracker: [cth_paint v1: the way to a buildable spec](https://github.com/mishazawa/cth_paint/issues/1) (label `wayfinder:map`); its tickets are sub-issues labelled `wayfinder:<type>`, ordered by GitHub's native "blocked by" links. Read the map before any task; decisions live in their closed tickets, the map only links them. Vocabulary is in [CONTEXT.md](CONTEXT.md); use its terms and avoid the ones it lists under _Avoid_. Once code exists, `docs/ARCHITECTURE.md` becomes the single source of truth and decisions go to `docs/adr/NNNN-title.md` (context, decision, consequences); a change that shifts the architecture updates them in the same change.
 
